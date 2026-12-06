@@ -1,0 +1,1 @@
+import random;random.seed(7);print('P(shared birthday, 23 people) =',round(sum(len({random.randrange(365)for _ in range(23)})<23 for _ in range(9999))/9999,3));open('/output/entry.txt','w').write(open(__file__).read())
